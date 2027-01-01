@@ -1,0 +1,5 @@
+scripts/editorial-v3/node_modules/
+scripts/editorial-v3/.tmp_frames/
+__pycache__/
+*.pyc
+.DS_Store

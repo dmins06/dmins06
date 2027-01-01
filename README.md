@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://my-portfolio-six-blond-38.vercel.app/">
-  <img src="assets/diminn-header.gif" width="100%" alt="DIMINN. — Le Hoang Duy Minh, aspiring Data Engineer"/>
+  <img src="assets/editorial-v3/diminn-header-v3.gif" width="100%" alt="DIMINN. — Le Hoang Duy Minh, Data Engineering, Data Science & AI Engineering"/>
 </a>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-4A0D18?style=for-the-badge&logo=vercel&logoColor=F7EFE8)](https://my-portfolio-six-blond-38.vercel.app/)
@@ -24,7 +24,7 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 ### [PetroTwin](https://github.com/dmins06/PetroTwin-) — Fuel Market Intelligence
 
-<img src="assets/petrotwin.gif" width="100%" alt="PetroTwin data ingestion, Bronze–Silver–Gold pipeline, TiDB and SARIMAX forecasting flow"/>
+<img src="assets/editorial-v3/petrotwin-v3.gif" width="100%" alt="PetroTwin V2 forecasting laptop showing Bronze–Silver–Gold ETL pipeline and SARIMAX fuel-price forecasting"/>
 
 *Team Leader & Data Engineering Lead · Completed*
 
@@ -36,21 +36,23 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 [Repository](https://github.com/dmins06/PetroTwin-) · [Live demo](https://petro-twin-three.vercel.app/)
 
-### Agentix Toolkit — AI Agent Engineering
+### [Agentix](https://github.com/dmins06/Agentix) — AI Agent Engineering Framework
 
-<img src="assets/agentix-toolkit.gif" width="100%" alt="Agentix toolkit workflow, selective knowledge retrieval and project context mapping"/>
+<img src="assets/editorial-v3/agentix-v3.gif" width="100%" alt="Agentix hardcover engineering notebook illustrating diminn-workflow, agentix-knowledge, and agentix-flowmap"/>
 
-*Solo Developer · Completed*
+*Solo Developer · Release Candidate*
 
-- Built **3 reusable components** for agent workflows, selective knowledge retrieval and project context mapping.
+- Built a local-first AI agent skills and engineering framework featuring **3 core skills**: `diminn-workflow`, `agentix-knowledge`, and `agentix-flowmap`.
 - Validated with **546 CPU, 35 CUDA and 26 FlowMap/integration tests**.
 - Recorded **100% correctness across 25 controlled pilot trials**.
 
 **Stack:** Python · Pytest · CUDA · LLM Tooling · Context Engineering · Git
 
+[Repository](https://github.com/dmins06/Agentix)
+
 ### [Resuvo](https://github.com/dmins06/Resuvo) — AI Resume Intelligence
 
-<img src="assets/resuvo.gif" width="100%" alt="Resuvo resume extraction, ATS and job-description scanning, and AI feedback flow"/>
+<img src="assets/editorial-v3/resuvo-v3.gif" width="100%" alt="Resuvo resume desk demonstrating document extraction, ATS Quick Scan, and JD Deep Scan"/>
 
 *Team Leader & AI Integration Engineer · Completed*
 
@@ -64,7 +66,13 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 <details>
 <summary><b>Currently in development — Drone Analytics</b></summary>
 
-Provenance-first data engineering and research for civilian drone applications in transportation and logistics. Focused on reproducible ETL, schema validation and Parquet datasets.
+<br/>
+
+<img src="assets/editorial-v3/drone-analytics-v3.gif" width="100%" alt="Drone Analytics research lab depicting civilian research drone over topographic map with ETL, schema validation, and Parquet output"/>
+
+*Team Leader & Data Engineer · In Development*
+
+Provenance-first data engineering and research for civilian drone applications in transportation and logistics. Focused on reproducible ETL, Pandera schema validation and Parquet datasets.
 
 [Repository](https://github.com/dmins06/Drone-Analytics)
 
@@ -72,9 +80,9 @@ Provenance-first data engineering and research for civilian drone applications i
 
 ## Competitions & hackathons
 
-### VNPT AI Hackathon 2026 — Track 2: The Builder
+### [Minh Harness](https://github.com/dmins06/Minh-Harness) — VNPT AI Hackathon 2026 (Track 2: The Builder)
 
-<img src="assets/vnpt-harness.gif" width="100%" alt="VNPT AI agent harness observation, reasoning, tool execution and output verification cycle"/>
+<img src="assets/editorial-v3/minh-harness-v3.gif" width="100%" alt="Minh Harness modular computing station illustrating Observe, Plan, Execute, and Verify autonomous runtime"/>
 
 *Participant · Round 2 Private Test · Submitted*
 
@@ -82,7 +90,7 @@ Developed a Harbor-compatible autonomous agent harness for LLM orchestration, we
 
 **Stack:** Python · Harbor · Docker · HTTPX · OpenPyXL · PyPDF · Pytest · ATIF
 
-[Submission repository](https://github.com/dmins06/Agentix)
+[Submission repository](https://github.com/dmins06/Minh-Harness)
 
 ## Current tech stack
 
