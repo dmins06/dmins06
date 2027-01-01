@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <a href="https://my-portfolio-six-blond-38.vercel.app/">
@@ -24,9 +25,11 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 ### [PetroTwin](https://github.com/dmins06/PetroTwin-) — Fuel Market Intelligence
 
+<div align="center">
 <a href="https://github.com/dmins06/PetroTwin-">
   <img src="assets/editorial-v3/petrotwin-v3.gif" width="82%" alt="PetroTwin V2 forecasting laptop showing Bronze–Silver–Gold ETL pipeline and SARIMAX fuel-price forecasting"/>
 </a>
+</div>
 
 *Team Leader & Data Engineering Lead · Completed*
 
@@ -40,9 +43,11 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 ### [Agentix](https://github.com/dmins06/Agentix) — AI Agent Engineering Framework
 
+<div align="center">
 <a href="https://github.com/dmins06/Agentix">
   <img src="assets/editorial-v3/agentix-v3.gif" width="82%" alt="Agentix hardcover engineering notebook illustrating diminn-workflow, agentix-knowledge, and agentix-flowmap"/>
 </a>
+</div>
 
 *Solo Developer · Release Candidate*
 
@@ -56,9 +61,11 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 ### [Resuvo](https://github.com/dmins06/Resuvo) — AI Resume Intelligence
 
+<div align="center">
 <a href="https://github.com/dmins06/Resuvo">
   <img src="assets/editorial-v3/resuvo-v3.gif" width="82%" alt="Resuvo resume desk demonstrating document extraction, ATS Quick Scan, and JD Deep Scan"/>
 </a>
+</div>
 
 *Team Leader & AI Integration Engineer · Completed*
 
@@ -74,9 +81,11 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 <br/>
 
+<div align="center">
 <a href="https://github.com/dmins06/Drone-Analytics">
   <img src="assets/editorial-v3/drone-analytics-v3.gif" width="82%" alt="Drone Analytics research lab depicting civilian research drone over topographic map with ETL, schema validation, and Parquet output"/>
 </a>
+</div>
 
 *Team Leader & Data Engineer · In Development*
 
@@ -90,9 +99,11 @@ Provenance-first data engineering and research for civilian drone applications i
 
 ### [Minh Harness](https://github.com/dmins06/Minh-Harness) — VNPT AI Hackathon 2026 (Track 2: The Builder)
 
+<div align="center">
 <a href="https://github.com/dmins06/Minh-Harness">
   <img src="assets/editorial-v3/minh-harness-v3.gif" width="82%" alt="Minh Harness modular computing station illustrating Observe, Plan, Execute, and Verify autonomous runtime"/>
 </a>
+</div>
 
 *Participant · Round 2 Private Test · Submitted*
 
