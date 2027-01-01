@@ -106,7 +106,6 @@ Developed a Harbor-compatible autonomous agent harness for LLM orchestration, we
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Core languages** | <img src="https://skillicons.dev/icons?i=python,cpp,ts,js&theme=light" height="32" alt="Python, C++, TypeScript and JavaScript"/> <br/> Python · SQL · C/C++ · TypeScript · JavaScript |
 | **Data engineering** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=light" height="32" alt="MySQL, PostgreSQL and SQLite"/> <br/> ETL/ELT · TiDB · MySQL · PostgreSQL · Parquet · Pandera · Data Quality |
 | **Data science & AI** | <img src="https://skillicons.dev/icons?i=pytorch&theme=light" height="32" alt="PyTorch"/> <br/> Pandas · NumPy · Scikit-learn · SARIMAX · PyTorch · Plotly |
 | **Agent engineering** | Context Engineering · LLM Orchestration · Tool Calling · Harbor · Agent Evaluation |
