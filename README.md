@@ -24,7 +24,9 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 ### [PetroTwin](https://github.com/dmins06/PetroTwin-) — Fuel Market Intelligence
 
-<img src="assets/editorial-v3/petrotwin-v3.gif" width="100%" alt="PetroTwin V2 forecasting laptop showing Bronze–Silver–Gold ETL pipeline and SARIMAX fuel-price forecasting"/>
+<a href="https://github.com/dmins06/PetroTwin-">
+  <img src="assets/editorial-v3/petrotwin-v3.gif" width="82%" alt="PetroTwin V2 forecasting laptop showing Bronze–Silver–Gold ETL pipeline and SARIMAX fuel-price forecasting"/>
+</a>
 
 *Team Leader & Data Engineering Lead · Completed*
 
@@ -38,7 +40,9 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 ### [Agentix](https://github.com/dmins06/Agentix) — AI Agent Engineering Framework
 
-<img src="assets/editorial-v3/agentix-v3.gif" width="100%" alt="Agentix hardcover engineering notebook illustrating diminn-workflow, agentix-knowledge, and agentix-flowmap"/>
+<a href="https://github.com/dmins06/Agentix">
+  <img src="assets/editorial-v3/agentix-v3.gif" width="82%" alt="Agentix hardcover engineering notebook illustrating diminn-workflow, agentix-knowledge, and agentix-flowmap"/>
+</a>
 
 *Solo Developer · Release Candidate*
 
@@ -52,7 +56,9 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 ### [Resuvo](https://github.com/dmins06/Resuvo) — AI Resume Intelligence
 
-<img src="assets/editorial-v3/resuvo-v3.gif" width="100%" alt="Resuvo resume desk demonstrating document extraction, ATS Quick Scan, and JD Deep Scan"/>
+<a href="https://github.com/dmins06/Resuvo">
+  <img src="assets/editorial-v3/resuvo-v3.gif" width="82%" alt="Resuvo resume desk demonstrating document extraction, ATS Quick Scan, and JD Deep Scan"/>
+</a>
 
 *Team Leader & AI Integration Engineer · Completed*
 
@@ -68,7 +74,9 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 <br/>
 
-<img src="assets/editorial-v3/drone-analytics-v3.gif" width="100%" alt="Drone Analytics research lab depicting civilian research drone over topographic map with ETL, schema validation, and Parquet output"/>
+<a href="https://github.com/dmins06/Drone-Analytics">
+  <img src="assets/editorial-v3/drone-analytics-v3.gif" width="82%" alt="Drone Analytics research lab depicting civilian research drone over topographic map with ETL, schema validation, and Parquet output"/>
+</a>
 
 *Team Leader & Data Engineer · In Development*
 
@@ -82,7 +90,9 @@ Provenance-first data engineering and research for civilian drone applications i
 
 ### [Minh Harness](https://github.com/dmins06/Minh-Harness) — VNPT AI Hackathon 2026 (Track 2: The Builder)
 
-<img src="assets/editorial-v3/minh-harness-v3.gif" width="100%" alt="Minh Harness modular computing station illustrating Observe, Plan, Execute, and Verify autonomous runtime"/>
+<a href="https://github.com/dmins06/Minh-Harness">
+  <img src="assets/editorial-v3/minh-harness-v3.gif" width="82%" alt="Minh Harness modular computing station illustrating Observe, Plan, Execute, and Verify autonomous runtime"/>
+</a>
 
 *Participant · Round 2 Private Test · Submitted*
 
@@ -119,6 +129,10 @@ B.Sc. in Data Science and Artificial Intelligence · 2024–Present
 ## GitHub activity
 
 <div align="center">
+  <a href="https://github.com/dmins06?tab=repositories">
+    <img width="88%" src="assets/editorial-v3/github-languages.svg" alt="GitHub programming language distribution across dmins06 public repositories"/>
+  </a>
+  <br/><br/>
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dmins06&bg_color=4A0D18&color=F7EFE8&line=DAA493&point=F7EFE8&area=true&area_color=821F2D&hide_border=true" alt="GitHub contribution activity"/>
 </div>
 
