@@ -1,354 +1,125 @@
-
 <div align="center">
 
-<a href="https://my-portfolio-six-blond-38.vercel.app">
-  <img src="assets/galaxy-header.svg" width="100%" alt="DIMINN Animated Black Galaxy"/>
+<a href="https://my-portfolio-six-blond-38.vercel.app/">
+  <img src="assets/diminn-header.gif" width="100%" alt="DIMINN. — Le Hoang Duy Minh, aspiring Data Engineer"/>
 </a>
 
-<a href="https://my-portfolio-six-blond-38.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/dmins06">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:dminondastr06@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-4A0D18?style=for-the-badge&logo=vercel&logoColor=F7EFE8)](https://my-portfolio-six-blond-38.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-821F2D?style=for-the-badge&logo=linkedin&logoColor=F7EFE8)](https://www.linkedin.com/in/dmins06/)
+[![Email](https://img.shields.io/badge/EMAIL-B45355?style=for-the-badge&logo=gmail&logoColor=F7EFE8)](mailto:dminondastr06@gmail.com)
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=808080&center=true&vCenter=true&width=650&lines=Aspiring+Data+Engineer.;Engineering+Reliable+Data+Pipelines.;Turning+Raw+Data+into+Meaningful+Insights.;Building+Intelligent+Data-Driven+Systems.;Build.+Analyze.+Engineer." alt="Typing animation"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=dmins06&style=flat-square&color=111111&label=PROFILE+VIEWS"/>
+**Data Engineering · Data Science · AI Engineering**
 
 </div>
 
-## 👨‍💻 About Me
+## About me
 
-Hi, I'm **Le Hoang Duy Minh (DIMINN.)**, a third-year Data Science and Artificial Intelligence student at the University of Transport Ho Chi Minh City (UTH), Vietnam.
+I'm **Le Hoang Duy Minh (Diminn)**, a third-year Data Science and Artificial Intelligence student at the University of Transport Ho Chi Minh City (UTH), Vietnam.
 
-I'm an aspiring **Data Engineer** with hands-on experience in automated data pipelines, time-series forecasting, AI agent engineering, and full-stack development.
+I build automated data pipelines, reproducible forecasting systems, and reliable AI applications. My primary focus is **Data Engineering**, with an interest in AI agent engineering and intelligent systems.
 
-Through leading collaborative engineering projects and developing autonomous AI systems, I focus on building reliable, reproducible, and practical technology solutions.
+**Open to Data Engineering internships.**
 
-- **Primary Focus:** Data Engineering
-- **Secondary Focus:** Data Science & AI Engineering
-- **Currently:** Open to internship opportunities
+## Selected projects
 
-> Good data science starts with good data engineering.
+### [PetroTwin](https://github.com/dmins06/PetroTwin-) — Fuel Market Intelligence
 
----
+<img src="assets/petrotwin.gif" width="100%" alt="PetroTwin data ingestion, Bronze–Silver–Gold pipeline, TiDB and SARIMAX forecasting flow"/>
 
-## ⚡ Core Technical Pillars
+*Team Leader & Data Engineering Lead · Completed*
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+- Integrated **8 data sources** into an automated Bronze–Silver–Gold ETL pipeline, producing **1,426 Gold-layer records**.
+- Developed SARIMAX forecasting and cold-start transfer for E10 RON95: **883.34 VND/L MAE**, 19.1% below the naive baseline in the V2 experiment.
+- Automated ingestion, database updates and actual-price reconciliation.
 
-<h3>⚙️ Data Engineering</h3>
+**Stack:** Python · SQL · Pandas · TiDB · SARIMAX · FastAPI · GitHub Actions
 
-- ETL / ELT Pipelines
-- Data Ingestion & Transformation
-- Data Quality & Validation
-- Database Design & Modeling
-- Bronze–Silver–Gold Architecture
-- Workflow Automation
+[Repository](https://github.com/dmins06/PetroTwin-) · [Live demo](https://petro-twin-three.vercel.app/)
 
-</td>
-<td width="50%" valign="top">
+### Agentix Toolkit — AI Agent Engineering
 
-<h3>📊 Data Science & ML</h3>
+<img src="assets/agentix-toolkit.gif" width="100%" alt="Agentix toolkit workflow, selective knowledge retrieval and project context mapping"/>
 
-- Exploratory Data Analysis
-- Statistical Modeling
-- Time-Series Forecasting
-- SARIMAX
-- Feature Engineering
-- Model Evaluation
+*Solo Developer · Completed*
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Built **3 reusable components** for agent workflows, selective knowledge retrieval and project context mapping.
+- Validated with **546 CPU, 35 CUDA and 26 FlowMap/integration tests**.
+- Recorded **100% correctness across 25 controlled pilot trials**.
 
-<h3>🤖 AI & Harness Engineering</h3>
+**Stack:** Python · Pytest · CUDA · LLM Tooling · Context Engineering · Git
 
-- Autonomous AI Agents
-- Harness Engineering
-- LLM Orchestration
-- Context Engineering
-- Tool Calling
-- Agent Benchmarking
+### [Resuvo](https://github.com/dmins06/Resuvo) — AI Resume Intelligence
 
-</td>
-<td width="50%" valign="top">
+<img src="assets/resuvo.gif" width="100%" alt="Resuvo resume extraction, ATS and job-description scanning, and AI feedback flow"/>
 
-<h3>☁️ Software & Infrastructure</h3>
+*Team Leader & AI Integration Engineer · Completed*
 
-- Python, SQL & REST APIs
-- Linux & Docker
-- Git & GitHub Actions
-- CI/CD & Automated Testing
-- Cloud Databases
-- Full-stack Development
+- Led a six-member team to develop **two evaluation modes**: ATS Quick Scan and job-description Deep Scan.
+- Implemented PDF/DOCX extraction, adaptive scoring and Gemini feedback with deterministic fallback.
 
-</td>
-</tr>
-</table>
+**Stack:** Python · FastAPI · React · TypeScript · PostgreSQL · Gemini API
 
----
+[Repository](https://github.com/dmins06/Resuvo)
 
-## 🚀 Featured Projects
+<details>
+<summary><b>Currently in development — Drone Analytics</b></summary>
 
-### 01. PetroTwin — Fuel Market Intelligence
+Provenance-first data engineering and research for civilian drone applications in transportation and logistics. Focused on reproducible ETL, schema validation and Parquet datasets.
 
-<img src="https://img.shields.io/badge/STATUS-COMPLETED-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/FLAGSHIP-PROJECT-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/TEAM-5%20MEMBERS-111111?style=flat-square"/>
+[Repository](https://github.com/dmins06/Drone-Analytics)
 
-**Role:** Team Leader & Data Engineering Lead
+</details>
 
-An end-to-end data engineering and time-series forecasting platform integrating Vietnamese fuel prices, Brent and WTI crude oil, USD/VND exchange rates, and historical fuel taxation data.
+## Competitions & hackathons
 
-- Automated multi-source ETL and Bronze–Silver–Gold architecture.
-- Data validation, relational database integration, and workflow automation.
-- SARIMAX forecasting, E10 cold-start methodology, and forecast reconciliation.
-- 1,426 Gold-layer records in the V2 dataset.
-- 19.1% lower E10 forecasting MAE than the naive baseline in the recorded V2 experiment.
+### VNPT AI Hackathon 2026 — Track 2: The Builder
 
-**Stack:** Python · Pandas · TiDB · MySQL · SARIMAX · FastAPI · Next.js · GitHub Actions
+<img src="assets/vnpt-harness.gif" width="100%" alt="VNPT AI agent harness observation, reasoning, tool execution and output verification cycle"/>
 
-<a href="https://github.com/dmins06/PetroTwin-">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://petro-twin-three.vercel.app/">
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+*Participant · Round 2 Private Test · Submitted*
 
-<br/>
+Developed a Harbor-compatible autonomous agent harness for LLM orchestration, web and desktop tooling, document processing and output verification. Passed **6/6 starter-kit examples in local validation** (not an official competition score).
 
-### 02. Drone Analytics — Data Engineering & Research
+**Stack:** Python · Harbor · Docker · HTTPX · OpenPyXL · PyPDF · Pytest · ATIF
 
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/TEAM-5%20MEMBERS-111111?style=flat-square"/>
+[Submission repository](https://github.com/dmins06/Agentix)
 
-**Role:** Team Leader & Data Engineer
+## Current tech stack
 
-A provenance-first data engineering and research project analyzing civilian drone applications in transportation and logistics.
+| Domain | Technologies |
+| :--- | :--- |
+| **Core languages** | <img src="https://skillicons.dev/icons?i=python,cpp,ts,js&theme=light" height="32" alt="Python, C++, TypeScript and JavaScript"/> <br/> Python · SQL · C/C++ · TypeScript · JavaScript |
+| **Data engineering** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=light" height="32" alt="MySQL, PostgreSQL and SQLite"/> <br/> ETL/ELT · TiDB · MySQL · PostgreSQL · Parquet · Pandera · Data Quality |
+| **Data science & AI** | <img src="https://skillicons.dev/icons?i=pytorch&theme=light" height="32" alt="PyTorch"/> <br/> Pandas · NumPy · Scikit-learn · SARIMAX · PyTorch · Plotly |
+| **Agent engineering** | Context Engineering · LLM Orchestration · Tool Calling · Harbor · Agent Evaluation |
+| **Application development** | <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,vite&theme=light" height="32" alt="FastAPI, React, Next.js and Vite"/> <br/> REST APIs · Gemini API · Web Applications |
+| **Infrastructure & automation** | <img src="https://skillicons.dev/icons?i=linux,docker,git,githubactions,vercel&theme=light" height="32" alt="Linux, Docker, Git, GitHub Actions and Vercel"/> <br/> CI/CD · Pytest · Linux · Docker · Render · Vercel |
 
-- Three independent ETL datasets: Applications, Performance, and Market.
-- Schema validation, data normalization, provenance, and quality control.
-- Parquet storage, automated testing, and reproducible research workflows.
+## Education & credentials
 
-**Stack:** Python · Pandas · Pandera · PyArrow · Parquet · Plotly · Pytest · GitHub Actions
+**University of Transport Ho Chi Minh City (UTH)**  
+B.Sc. in Data Science and Artificial Intelligence · 2024–Present
 
-<a href="https://github.com/dmins06/Drone-Analytics">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+| Certification | Issuer | Verify |
+| :--- | :--- | :---: |
+| AI Foundations | OpenAI Academy | [Credential](https://oaiacademy.credential.net/0d82a191-4414-482b-9a77-380034a0415b) |
+| AI Fluency for Students | Claude Academy | [Credential](https://academy.claude.com/verify/0e765d9927fbfc37d81b3de12f971002) |
+| Data Literacy | IBM SkillsBuild | [Credential](https://credly.com/go/1vU9oCAI) |
+| Generative AI in Action | IBM SkillsBuild | [Credential](https://credly.com/badges/450fd78f-c282-4217-bdca-d84a91ff963e) |
+| Gemini Certified University Student | Google for Education | [Credential](https://edu.google.accredible.com/4e20f6cf-4d03-4e45-9460-07f37aa16644#acc.cxAU9p2j) |
 
-<br/>
-
-### 03. Agentix — Autonomous AI Agent Harness
-
-<img src="https://img.shields.io/badge/STATUS-SUBMITTED-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI-HARNESS%20ENGINEERING-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/VNPT_AI-HACKATHON%202026-111111?style=flat-square"/>
-
-**Role:** AI Agent Harness Developer
-
-A Harbor-compatible autonomous AI agent harness developed for VNPT AI Hackathon 2026 — Track 2: The Builder.
-
-- Multi-model LLM orchestration and context management.
-- Autonomous execution across web applications, documents, spreadsheets, and desktop environments.
-- Automated output verification, rate limiting, and trajectory recording.
-- Docker-based execution under constrained environments.
-- Achieved full reward on 6/6 starter-kit example tasks during development.
-
-**Stack:** Python · Harbor · Docker · HTTPX · OpenPyXL · PyPDF · X11 · ATIF · Pytest
-
-<a href="https://github.com/dmins06/Agentix">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/>
-
-### 04. Resuvo — AI-Powered Resume Intelligence
-
-<img src="https://img.shields.io/badge/STATUS-COMPLETED-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/TEAM-6%20MEMBERS-111111?style=flat-square"/>
-
-**Role:** Team Leader · Full-stack Developer · AI Integration Engineer
-
-An AI-powered resume evaluation platform providing ATS compatibility analysis, job-description matching, adaptive scoring, and personalized recommendations.
-
-- PDF/DOCX processing and structured data extraction.
-- Quick Scan, Deep Scan, and career-level-specific evaluation.
-- Gemini API integration with deterministic fallback mechanisms.
-
-**Stack:** Python · FastAPI · React · TypeScript · PostgreSQL · Gemini API · Docker
-
-<a href="https://github.com/dmins06/Resuvo">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
----
-
-## 🏆 Competitions & Hackathons
-
-### VNPT AI Hackathon 2026
-
-<img src="https://img.shields.io/badge/TRACK%202-THE%20BUILDER-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/ROUND%202-PRIVATE%20TEST-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-SUBMITTED-111111?style=flat-square"/>
-
-Developed and submitted **[Agentix](https://github.com/dmins06/Agentix)**, an autonomous AI Agent Harness focusing on reliable task execution, multimodal tools, LLM orchestration, context efficiency, and automated evaluation.
-
----
-
-## 🛠 Technology Stack
+## GitHub activity
 
 <div align="center">
-
-<h4>DATA ENGINEERING & DATABASES</h4>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=light"/>
-
-<p>
-
-SQL · TiDB Cloud · ETL/ELT · Pandera · PyArrow · Apache Parquet · SQLAlchemy
-
-</p>
-
-<h4>PROGRAMMING LANGUAGES</h4>
-
-<img src="https://skillicons.dev/icons?i=python,cpp,typescript,javascript&theme=light"/>
-
-<p>Python · SQL · C++ · TypeScript · JavaScript</p>
-
-<h4>DATA SCIENCE & MACHINE LEARNING</h4>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg" width="48" height="48"/>
-
-<p>NumPy · Pandas · Scikit-learn · SARIMAX · PyTorch · Plotly</p>
-
-<h4>AI & HARNESS ENGINEERING</h4>
-
-<img src="https://img.shields.io/badge/AI_Agents-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/Harness_Engineering-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM_Orchestration-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/Context_Engineering-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/Harbor-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/Agent_Evaluation-111111?style=flat-square"/>
-
-<h4>DEVOPS & AUTOMATION</h4>
-
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,vercel&theme=light"/>
-
-<p>CI/CD · Pytest · Ruff · Docker · Render · GitHub Actions</p>
-
-<h4>APPLICATION DEVELOPMENT</h4>
-
-<img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,vite,tailwind&theme=light"/>
-
-<p>FastAPI · REST APIs · React · Next.js · Gemini API</p>
-
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dmins06&bg_color=4A0D18&color=F7EFE8&line=DAA493&point=F7EFE8&area=true&area_color=821F2D&hide_border=true" alt="GitHub contribution activity"/>
 </div>
 
 ---
 
-## 📊 GitHub Analytics
-
 <div align="center">
-
-<a href="https://github.com/dmins06">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=dmins06&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&icon_color=111111&rank_icon=github" alt="GitHub Statistics"/>
-</a>
-<a href="https://github.com/dmins06">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dmins06&layout=compact&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&langs_count=8" alt="Most Used Languages"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/dmins06">
-  <img width="65%" src="https://streak-stats.demolab.com?user=dmins06&hide_border=true&background=FFFFFF&ring=111111&fire=555555&currStreakLabel=111111&sideLabels=555555&currStreakNum=111111&sideNums=111111&dates=777777" alt="GitHub Contribution Streak"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/dmins06">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dmins06&bg_color=ffffff&color=333333&line=555555&point=111111&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-</a>
-
-</div>
-
----
-
-## 🎓 Education
-
-**University of Transport Ho Chi Minh City (UTH)**
-
-B.Sc. in Data Science and Artificial Intelligence
-
-**2024 – Present | Third-Year Student**
-
-Academic foundations: Database Systems, Data Structures & Algorithms, Statistics, Machine Learning, Artificial Intelligence, and Software Engineering.
-
----
-
-## 🏅 Certifications & Credentials
-
-| Certification | Issuer | Year | Credential |
-| :--- | :--- | :---: | :---: |
-| AI Foundations | OpenAI Academy | 2026 | [Verify](https://oaiacademy.credential.net/0d82a191-4414-482b-9a77-380034a0415b) |
-| AI Fluency for Students | Claude Academy | 2026 | [Verify](https://academy.claude.com/verify/0e765d9927fbfc37d81b3de12f971002) |
-| Data Literacy | IBM SkillsBuild | 2026 | [Verify](https://credly.com/go/1vU9oCAI) |
-| Generative AI in Action | IBM SkillsBuild | 2026 | [Verify](https://credly.com/badges/450fd78f-c282-4217-bdca-d84a91ff963e) |
-| Gemini Certified University Student | Google for Education | 2025–2028 | [Verify](https://edu.google.accredible.com/4e20f6cf-4d03-4e45-9460-07f37aa16644#acc.cxAU9p2j) |
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CREDENTIALS-5-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/ISSUERS-4-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/CONTINUOUS-LEARNING-111111?style=flat-square"/>
-
-</div>
-
----
-
-## 📬 Let's Connect & Build Together
-
-Open to internship opportunities, engineering collaborations, and research projects in **Data Engineering, Data Science, and Artificial Intelligence**.
-
-<div align="center">
-
-<a href="https://my-portfolio-six-blond-38.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/dmins06">
-  <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:dminondastr06@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/dmins06">
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://my-portfolio-six-blond-38.vercel.app/Le_Hoang_Duy_Minh_CV.pdf">
-  <img src="https://img.shields.io/badge/VIEW%20CV-111111?style=for-the-badge&logo=readthedocs&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Turning Data into Meaningful Insights.**
 
 **DIMINN. — Build. Analyze. Engineer.**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=90&section=footer&animation=fadeIn" width="100%" alt="Footer"/>
+[Portfolio](https://my-portfolio-six-blond-38.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/dmins06/) · [Email](mailto:dminondastr06@gmail.com)
 
 </div>
