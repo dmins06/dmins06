@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="GitHub programming language distribution for dmins06">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A0D18"/>
+      <stop offset="65%" stop-color="#2D0912"/>
+      <stop offset="100%" stop-color="#180B10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="22%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#821F2D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#180B10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Studio Card Base -->
+  <rect x="0" y="0" width="960" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="960" height="320" rx="14" fill="url(#glow)"/>
+  <rect x="12" y="12" width="936" height="296" rx="9" fill="none" stroke="#DAA493" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Eyebrow Header -->
+  <circle cx="38" cy="38" r="3" fill="#DAA493"/>
+  <text x="50" y="42" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2">GITHUB LANGUAGE DISTRIBUTION  ·  DMINS06</text>
+  <text x="922" y="42" fill="#DAA493" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4" text-anchor="end">14 PUBLIC REPOS (NON-FORK)</text>
+  <line x1="34" y1="56" x2="926" y2="56" stroke="#DAA493" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Donut Chart -->
+  <g>
+    <circle cx="195" cy="168" r="112" fill="none" stroke="#DAA493" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4"/>
+    <path d="M 196.09 64.01 A 104.00 104.00 0 0 1 260.53 248.75 L 234.07 216.14 A 62.00 62.00 0 0 0 195.65 106.00 Z" fill="#DAA493" stroke="#240810" stroke-width="0.6"><title>Python: 39.32%</title></path>
+    <path d="M 258.83 250.11 A 104.00 104.00 0 0 1 91.14 162.70 L 133.08 164.84 A 62.00 62.00 0 0 0 233.05 216.95 Z" fill="#821F2D" stroke="#240810" stroke-width="0.6"><title>Jupyter Notebook: 36.66%</title></path>
+    <path d="M 91.27 160.52 A 104.00 104.00 0 0 1 164.32 68.63 L 176.71 108.76 A 62.00 62.00 0 0 0 133.16 163.54 Z" fill="#F7EFE8" stroke="#240810" stroke-width="0.6"><title>TypeScript: 19.42%</title></path>
+    <path d="M 166.41 68.01 A 104.00 104.00 0 0 1 174.75 65.99 L 182.93 107.19 A 62.00 62.00 0 0 0 177.95 108.39 Z" fill="#B86B64" stroke="#240810" stroke-width="0.6"><title>HTML: 1.65%</title></path>
+    <path d="M 176.89 65.59 A 104.00 104.00 0 0 1 183.97 64.59 L 188.42 106.35 A 62.00 62.00 0 0 0 184.20 106.95 Z" fill="#9C4552" stroke="#240810" stroke-width="0.6"><title>CSS: 1.43%</title></path>
+    <path d="M 186.13 64.38 A 104.00 104.00 0 0 1 192.79 64.02 L 193.68 106.01 A 62.00 62.00 0 0 0 189.71 106.23 Z" fill="#E3C2B4" stroke="#240810" stroke-width="0.6"><title>JavaScript: 1.35%</title></path>
+    <path d="M 194.15 64.00 A 104.00 104.00 0 0 1 195.33 64.00 L 195.19 106.00 A 62.00 62.00 0 0 0 194.49 106.00 Z" fill="#6B3641" stroke="#240810" stroke-width="0.6"><title>Other: 0.17%</title></path>
+    <circle cx="195" cy="168" r="57" fill="#1C0910" stroke="#DAA493" stroke-opacity="0.2" stroke-width="1"/>
+    <text x="195" y="164" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="700" text-anchor="middle">39.3%</text>
+    <text x="195" y="184" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4" text-anchor="middle">PYTHON</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="336" y1="74" x2="336" y2="288" stroke="#DAA493" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Legend Breakdown -->
+  <g>
+    <g transform="translate(375, 92)">
+      <circle cx="6" cy="-4" r="5" fill="#DAA493"/>
+      <text x="22" y="0" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Python</text>
+      <rect x="175" y="-10" width="240" height="8" rx="4" fill="rgba(247,239,232,0.09)"/>
+      <rect x="175" y="-10" width="94.4" height="8" rx="4" fill="#DAA493"/>
+      <text x="433" y="0" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="start">39.3%</text>
+    </g>
+    <g transform="translate(375, 122)">
+      <circle cx="6" cy="-4" r="5" fill="#821F2D"/>
+      <text x="22" y="0" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Jupyter Notebook</text>
+      <rect x="175" y="-10" width="240" height="8" rx="4" fill="rgba(247,239,232,0.09)"/>
+      <rect x="175" y="-10" width="88.0" height="8" rx="4" fill="#821F2D"/>
+      <text x="433" y="0" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="start">36.7%</text>
+    </g>
+    <g transform="translate(375, 152)">
+      <circle cx="6" cy="-4" r="5" fill="#F7EFE8"/>
+      <text x="22" y="0" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
+      <rect x="175" y="-10" width="240" height="8" rx="4" fill="rgba(247,239,232,0.09)"/>
+      <rect x="175" y="-10" width="46.6" height="8" rx="4" fill="#F7EFE8"/>
+      <text x="433" y="0" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="start">19.4%</text>
+    </g>
+    <g transform="translate(375, 182)">
+      <circle cx="6" cy="-4" r="5" fill="#B86B64"/>
+      <text x="22" y="0" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600">HTML</text>
+      <rect x="175" y="-10" width="240" height="8" rx="4" fill="rgba(247,239,232,0.09)"/>
+      <rect x="175" y="-10" width="4.0" height="8" rx="4" fill="#B86B64"/>
+      <text x="433" y="0" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="start">1.6%</text>
+    </g>
+    <g transform="translate(375, 212)">
+      <circle cx="6" cy="-4" r="5" fill="#9C4552"/>
+      <text x="22" y="0" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600">CSS</text>
+      <rect x="175" y="-10" width="240" height="8" rx="4" fill="rgba(247,239,232,0.09)"/>
+      <rect x="175" y="-10" width="4.0" height="8" rx="4" fill="#9C4552"/>
+      <text x="433" y="0" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="start">1.4%</text>
+    </g>
+    <g transform="translate(375, 242)">
+      <circle cx="6" cy="-4" r="5" fill="#E3C2B4"/>
+      <text x="22" y="0" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600">JavaScript</text>
+      <rect x="175" y="-10" width="240" height="8" rx="4" fill="rgba(247,239,232,0.09)"/>
+      <rect x="175" y="-10" width="4.0" height="8" rx="4" fill="#E3C2B4"/>
+      <text x="433" y="0" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="start">1.4%</text>
+    </g>
+    <g transform="translate(375, 272)">
+      <circle cx="6" cy="-4" r="5" fill="#6B3641"/>
+      <text x="22" y="0" fill="#F7EFE8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Other</text>
+      <rect x="175" y="-10" width="240" height="8" rx="4" fill="rgba(247,239,232,0.09)"/>
+      <rect x="175" y="-10" width="4.0" height="8" rx="4" fill="#6B3641"/>
+      <text x="433" y="0" fill="#DAA493" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="start">0.2%</text>
+    </g>
+  </g>
+</svg>
