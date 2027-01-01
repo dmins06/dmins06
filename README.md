@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://my-portfolio-six-blond-38.vercel.app/">
-  <img src="assets/editorial-v3/diminn-header-v3.gif" width="100%" alt="DIMINN. — Le Hoang Duy Minh, Data Engineering, Data Science & AI Engineering"/>
+  <img src="assets/diminn-header.gif" width="100%" alt="DIMINN. — Le Hoang Duy Minh, Data Engineering, Data Science & AI Engineering"/>
 </a>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-4A0D18?style=for-the-badge&logo=vercel&logoColor=F7EFE8)](https://my-portfolio-six-blond-38.vercel.app/)
