@@ -119,11 +119,11 @@ B.Sc. in Data Science and Artificial Intelligence · 2024–Present
 
 | Certification | Issuer | Verify |
 | :--- | :--- | :---: |
-| AI Foundations | OpenAI Academy | [Credential](https://oaiacademy.credential.net/0d82a191-4414-482b-9a77-380034a0415b) |
-| AI Fluency for Students | Claude Academy | [Credential](https://academy.claude.com/verify/0e765d9927fbfc37d81b3de12f971002) |
-| Data Literacy | IBM SkillsBuild | [Credential](https://credly.com/go/1vU9oCAI) |
-| Generative AI in Action | IBM SkillsBuild | [Credential](https://credly.com/badges/450fd78f-c282-4217-bdca-d84a91ff963e) |
-| Gemini Certified University Student | Google for Education | [Credential](https://edu.google.accredible.com/4e20f6cf-4d03-4e45-9460-07f37aa16644#acc.cxAU9p2j) |
+| <img src="assets/editorial-v3/icons/openai.svg" width="18" height="18" align="absmiddle" alt="OpenAI"/> &nbsp;AI Foundations | OpenAI Academy | [Credential](https://oaiacademy.credential.net/0d82a191-4414-482b-9a77-380034a0415b) |
+| <img src="assets/editorial-v3/icons/claude.svg" width="18" height="18" align="absmiddle" alt="Claude"/> &nbsp;AI Fluency for Students | Claude Academy | [Credential](https://academy.claude.com/verify/0e765d9927fbfc37d81b3de12f971002) |
+| <img src="assets/editorial-v3/icons/ibm.svg" width="18" height="18" align="absmiddle" alt="IBM"/> &nbsp;Data Literacy | IBM SkillsBuild | [Credential](https://credly.com/go/1vU9oCAI) |
+| <img src="assets/editorial-v3/icons/ibm.svg" width="18" height="18" align="absmiddle" alt="IBM"/> &nbsp;Generative AI in Action | IBM SkillsBuild | [Credential](https://credly.com/badges/450fd78f-c282-4217-bdca-d84a91ff963e) |
+| <img src="assets/editorial-v3/icons/gemini.svg" width="18" height="18" align="absmiddle" alt="Gemini"/> &nbsp;Gemini Certified University Student | Google for Education | [Credential](https://edu.google.accredible.com/4e20f6cf-4d03-4e45-9460-07f37aa16644#acc.cxAU9p2j) |
 
 ## GitHub activity
 
