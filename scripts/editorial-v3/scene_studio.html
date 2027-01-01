@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1200, initial-scale=1.0" />
+<title>DIMINN Editorial V3 Studio</title>
+<style>
+  @font-face {
+    font-family: 'BebasNeue';
+    src: url('/fonts/BebasNeue_400Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('/fonts/Inter_400Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('/fonts/Inter_700Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Caveat';
+    src: url('/fonts/Caveat_700Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'DejaVuMono';
+    src: url('/fonts/DejaVuSansMono.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    width: 1200px;
+    height: 400px;
+    overflow: hidden;
+    background: #180B10;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: 'Inter', sans-serif;
+  }
+
+  #stage {
+    position: relative;
+    width: 1200px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 14px;
+  }
+
+  #gl-canvas {
+    position: absolute;
+    inset: 0;
+    width: 1200px;
+    height: 400px;
+    display: block;
+  }
+
+  #editorial-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  /* Subtle editorial frame hairline */
+  .frame-border {
+    position: absolute;
+    inset: 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(218, 164, 147, 0.24);
+    pointer-events: none;
+    z-index: 20;
+  }
+  .frame-border.light {
+    border-color: rgba(74, 13, 24, 0.16);
+  }
+
+  /* Subtle paper/film vignette */
+  .vignette-dark {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 70% 50%, rgba(218, 164, 147, 0.06) 0%, rgba(24, 11, 16, 0.0) 58%),
+      linear-gradient(90deg, rgba(24, 11, 16, 0.72) 0%, rgba(24, 11, 16, 0.34) 38%, rgba(24, 11, 16, 0.0) 64%);
+    pointer-events: none;
+    z-index: 5;
+  }
+
+  .vignette-light {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(247, 239, 232, 0.86) 0%, rgba(247, 239, 232, 0.48) 37%, rgba(247, 239, 232, 0.0) 62%);
+    pointer-events: none;
+    z-index: 5;
+  }
+
+  .col-left {
+    position: absolute;
+    left: 44px;
+    top: 38px;
+    bottom: 36px;
+    width: 455px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .eyebrow {
+    font-family: 'DejaVuMono', monospace;
+    font-size: 11px;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .eyebrow .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  .display-title {
+    font-family: 'BebasNeue', sans-serif;
+    letter-spacing: 2.5px;
+    line-height: 0.92;
+  }
+
+  .subtitle {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+  }
+
+  .meta-line {
+    font-family: 'DejaVuMono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.6px;
+  }
+
+  .hairline {
+    height: 1px;
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-family: 'DejaVuMono', monospace;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+  }
+
+  .phase-strip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'DejaVuMono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.8px;
+  }
+
+  .phase-pill {
+    padding: 3px 8px;
+    border-radius: 4px;
+    transition: none;
+  }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/scripts/editorial-v3/node_modules/three/build/three.module.js"
+  }
+}
+</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl-canvas" width="1200" height="400"></canvas>
+  <div id="vignette"></div>
+  <div id="editorial-overlay"></div>
+  <div id="frame-border" class="frame-border"></div>
+</div>
+<script type="module">
+  import * as THREE from 'three';
+
+  const params = new URLSearchParams(window.location.search);
+  const sceneName = params.get('scene') || 'header';
+
+  const moduleMap = {
+    header: '/scripts/editorial-v3/scenes/header.js',
+    petrotwin: '/scripts/editorial-v3/scenes/petrotwin.js',
+    agentix: '/scripts/editorial-v3/scenes/agentix.js',
+    resuvo: '/scripts/editorial-v3/scenes/resuvo.js',
+    minh_harness: '/scripts/editorial-v3/scenes/minh_harness.js',
+    drone_analytics: '/scripts/editorial-v3/scenes/drone_analytics.js',
+  };
+
+  async function boot() {
+    await document.fonts.ready;
+    const mod = await import(moduleMap[sceneName]);
+    const canvas = document.getElementById('gl-canvas');
+    const overlay = document.getElementById('editorial-overlay');
+    const vignette = document.getElementById('vignette');
+    const frameBorder = document.getElementById('frame-border');
+
+    const renderer = new THREE.WebGLRenderer({
+      canvas,
+      antialias: true,
+      alpha: false,
+      preserveDrawingBuffer: true,
+      powerPreference: 'high-performance',
+    });
+    renderer.setSize(1200, 400, false);
+    renderer.setPixelRatio(1);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.08;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const controller = mod.createScene({
+      THREE,
+      renderer,
+      overlay,
+      vignette,
+      frameBorder,
+    });
+
+    window.__renderFrame = (t) => {
+      controller.update(t);
+      renderer.render(controller.scene, controller.camera);
+    };
+
+    window.__renderFrame(0);
+    window.__sceneReady = true;
+  }
+
+  boot().catch((err) => {
+    console.error(err);
+    window.__sceneError = String(err);
+  });
+</script>
+</body>
+</html>
