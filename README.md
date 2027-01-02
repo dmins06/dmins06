@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://my-portfolio-six-blond-38.vercel.app/">
-  <img src="assets/diminn-header.gif" width="100%" alt="DIMINN. — Le Hoang Duy Minh, Data Engineering, Data Science & AI Engineering"/>
+  <img src="assets/diminn-header.gif" width="100%" alt="DIMINN. Tet Edition — Le Hoang Duy Minh, Data Engineering, Data Science & AI Engineering"/>
 </a>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-4A0D18?style=for-the-badge&logo=vercel&logoColor=F7EFE8)](https://my-portfolio-six-blond-38.vercel.app/)
@@ -27,7 +27,7 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 <div align="center">
 <a href="https://github.com/dmins06/PetroTwin-">
-  <img src="assets/editorial-v3/petrotwin-v3.gif" width="82%" alt="PetroTwin V2 forecasting laptop showing Bronze–Silver–Gold ETL pipeline and SARIMAX fuel-price forecasting"/>
+  <img src="assets/editorial-v3/petrotwin-v3.gif" width="82%" alt="PetroTwin V2 forecasting laptop in a Tet-themed editorial scene showing Bronze–Silver–Gold ETL pipeline and SARIMAX fuel-price forecasting"/>
 </a>
 </div>
 
@@ -45,7 +45,7 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 <div align="center">
 <a href="https://github.com/dmins06/Agentix">
-  <img src="assets/editorial-v3/agentix-v3.gif" width="82%" alt="Agentix hardcover engineering notebook illustrating diminn-workflow, agentix-knowledge, and agentix-flowmap"/>
+  <img src="assets/editorial-v3/agentix-v3.gif" width="82%" alt="Agentix hardcover engineering notebook in a Tet-themed editorial scene illustrating diminn-workflow, agentix-knowledge, and agentix-flowmap"/>
 </a>
 </div>
 
@@ -63,7 +63,7 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 <div align="center">
 <a href="https://github.com/dmins06/Resuvo">
-  <img src="assets/editorial-v3/resuvo-v3.gif" width="82%" alt="Resuvo resume desk demonstrating document extraction, ATS Quick Scan, and JD Deep Scan"/>
+  <img src="assets/editorial-v3/resuvo-v3.gif" width="82%" alt="Resuvo resume desk in a Tet-themed editorial scene demonstrating document extraction, ATS Quick Scan, and JD Deep Scan"/>
 </a>
 </div>
 
@@ -83,7 +83,7 @@ I build automated data pipelines, reproducible forecasting systems, and reliable
 
 <div align="center">
 <a href="https://github.com/dmins06/Drone-Analytics">
-  <img src="assets/editorial-v3/drone-analytics-v3.gif" width="82%" alt="Drone Analytics research lab depicting civilian research drone over topographic map with ETL, schema validation, and Parquet output"/>
+  <img src="assets/editorial-v3/drone-analytics-v3.gif" width="82%" alt="Drone Analytics research lab in a Tet-themed editorial scene depicting civilian research drone over topographic map with ETL, schema validation, and Parquet output"/>
 </a>
 </div>
 
@@ -101,7 +101,7 @@ Provenance-first data engineering and research for civilian drone applications i
 
 <div align="center">
 <a href="https://github.com/dmins06/Minh-Harness">
-  <img src="assets/editorial-v3/minh-harness-v3.gif" width="82%" alt="Minh Harness modular computing station illustrating Observe, Plan, Execute, and Verify autonomous runtime"/>
+  <img src="assets/editorial-v3/minh-harness-v3.gif" width="82%" alt="Minh Harness modular computing station in a Tet-themed editorial scene illustrating Observe, Plan, Execute, and Verify autonomous runtime"/>
 </a>
 </div>
 

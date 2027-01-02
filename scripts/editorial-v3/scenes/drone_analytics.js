@@ -9,6 +9,7 @@ import {
   smoothstep,
   lerp,
 } from '../shared.js';
+import { createBaoLiXi, createMaiBranch, createFloatingPetals } from '../tet_props.js';
 
 function createTopoMapTexture(THREE, layerProg, pipeProg) {
   const c = document.createElement('canvas');
@@ -311,6 +312,32 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
   scanCone.position.set(0, -0.62, 0.12);
   drone.add(scanCone);
 
+  // Subtle edge-only Tet accents preserving research lab credibility
+  const liXi = createBaoLiXi(THREE, { scale: 0.68, variant: 1 });
+  liXi.position.set(4.15, -0.35, 0.68);
+  liXi.rotation.y = -0.38;
+  scene.add(liXi);
+
+  const maiBranch = createMaiBranch(THREE, {
+    scale: 0.85,
+    density: 'minimal',
+    swayAmp: 0.022,
+    phase: 0.7,
+    darkMode: false,
+  });
+  maiBranch.group.position.set(6.05, 1.65, -0.65);
+  maiBranch.group.rotation.set(0.18, -0.12, 0.1);
+  scene.add(maiBranch.group);
+
+  const petals = createFloatingPetals(THREE, {
+    count: 2,
+    bounds: { xMin: 2.6, xMax: 4.6, yMin: -0.2, yMax: 1.9, zMin: -0.8, zMax: 0.6 },
+    scale: 0.75,
+    seed: 404,
+    darkMode: false,
+  });
+  scene.add(petals.group);
+
   return {
     scene,
     camera,
@@ -341,6 +368,9 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
       const updatedCanvas = createTopoMapTexture(THREE, layerProg, pipeProg);
       topoTex.image = updatedCanvas;
       topoTex.needsUpdate = true;
+
+      maiBranch.update(t);
+      petals.update(t);
 
       camera.position.x = 1.1 + Math.sin(ang) * 0.14;
       camera.position.y = 2.68 + Math.cos(ang) * 0.06;

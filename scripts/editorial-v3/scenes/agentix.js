@@ -9,6 +9,7 @@ import {
   smoothstep,
   lerp,
 } from '../shared.js';
+import { createBaoLiXi, createMaiBranch, createFloatingPetals } from '../tet_props.js';
 
 function drawNotebookPage(ctx, w, h, chapter, diagramProg) {
   // Warm ivory cotton paper
@@ -439,6 +440,32 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
   penTip.position.z = 0.94;
   penGroup.add(penTip);
 
+  // Tet seasonal accents: refined red envelope on desk + graceful hoa mai branch at upper-right
+  const liXi = createBaoLiXi(THREE, { scale: 0.8, variant: 0 });
+  liXi.position.set(4.18, -0.25, -0.84);
+  liXi.rotation.y = -0.26;
+  scene.add(liXi);
+
+  const maiBranch = createMaiBranch(THREE, {
+    scale: 0.92,
+    density: 'normal',
+    swayAmp: 0.028,
+    phase: 1.1,
+    darkMode: true,
+  });
+  maiBranch.group.position.set(5.45, 0.65, -1.42);
+  maiBranch.group.rotation.set(0.55, -0.2, 0.1);
+  scene.add(maiBranch.group);
+
+  const petals = createFloatingPetals(THREE, {
+    count: 4,
+    bounds: { xMin: 0.5, xMax: 3.9, yMin: -0.15, yMax: 1.8, zMin: -1.3, zMax: 0.9 },
+    scale: 0.82,
+    seed: 202,
+    darkMode: true,
+  });
+  scene.add(petals.group);
+
   return {
     scene,
     camera,
@@ -482,6 +509,9 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
         else rightPageMat.map = surf2.tex;
       }
       rightPageMat.needsUpdate = true;
+
+      maiBranch.update(t);
+      petals.update(t);
 
       // Subtle camera motion
       const ang = t * Math.PI * 2;
