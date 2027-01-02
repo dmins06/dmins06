@@ -9,6 +9,7 @@ import {
   smoothstep,
   lerp,
 } from '../shared.js';
+import { createBaoLiXi, createMaiBranch, createFloatingPetals } from '../tet_props.js';
 
 function createModuleLabelTexture(THREE, code, title, sub) {
   const c = document.createElement('canvas');
@@ -221,6 +222,32 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
   edges.position.y = 0.94;
   station.add(edges);
 
+  // Restrained Tet accents preserving advanced technical computing atmosphere
+  const liXi = createBaoLiXi(THREE, { scale: 0.72, variant: 0 });
+  liXi.position.set(3.98, -0.35, 0.62);
+  liXi.rotation.y = -0.42;
+  scene.add(liXi);
+
+  const maiBranch = createMaiBranch(THREE, {
+    scale: 0.9,
+    density: 'minimal',
+    swayAmp: 0.025,
+    phase: 1.8,
+    darkMode: true,
+  });
+  maiBranch.group.position.set(6.15, 1.92, -0.6);
+  maiBranch.group.rotation.set(0.14, -0.15, 0.1);
+  scene.add(maiBranch.group);
+
+  const petals = createFloatingPetals(THREE, {
+    count: 3,
+    bounds: { xMin: 0.6, xMax: 4.4, yMin: -0.2, yMax: 2.0, zMin: -0.9, zMax: 0.8 },
+    scale: 0.78,
+    seed: 505,
+    darkMode: true,
+  });
+  scene.add(petals.group);
+
   return {
     scene,
     camera,
@@ -256,6 +283,9 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
         m.ledMat.emissiveIntensity = 0.08 + level * (isVerify ? 2.4 : 1.9);
         m.glow.intensity = active * 1.4;
       });
+
+      maiBranch.update(t);
+      petals.update(t);
 
       const ang = t * Math.PI * 2;
       camera.position.x = 1.18 + Math.sin(ang) * 0.18;

@@ -10,6 +10,7 @@ import {
   smoothstep,
   lerp,
 } from '../shared.js';
+import { createBaoLiXi, createMaiBranch, createFloatingPetals } from '../tet_props.js';
 
 function drawPetroScreen(ctx, w, h, p) {
   const { illum, pipeProg, chartProg, sarimaxProg } = p;
@@ -402,6 +403,32 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
   repMesh.receiveShadow = true;
   reportGroup.add(repMesh);
 
+  // Tet seasonal accents: one small bao li xi near laptop, one mai branch at right frame edge, gentle petals
+  const liXi = createBaoLiXi(THREE, { scale: 0.72, variant: 0 });
+  liXi.position.set(-1.55, 0.0, 0.78);
+  liXi.rotation.y = 0.34;
+  stage.add(liXi);
+
+  const maiBranch = createMaiBranch(THREE, {
+    scale: 0.88,
+    density: 'normal',
+    swayAmp: 0.028,
+    phase: 0.2,
+    darkMode: false,
+  });
+  maiBranch.group.position.set(3.55, 1.85, -0.55);
+  maiBranch.group.rotation.set(0.12, -0.18, 0.14);
+  stage.add(maiBranch.group);
+
+  const petals = createFloatingPetals(THREE, {
+    count: 4,
+    bounds: { xMin: 0.4, xMax: 3.3, yMin: -0.25, yMax: 2.0, zMin: -0.8, zMax: 0.9 },
+    scale: 0.88,
+    seed: 101,
+    darkMode: false,
+  });
+  scene.add(petals.group);
+
   return {
     scene,
     camera,
@@ -436,6 +463,9 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
         sarimaxProg,
       });
       scrTex.needsUpdate = true;
+
+      maiBranch.update(t);
+      petals.update(t);
 
       // Subtle seamless camera breathing
       const ang = t * Math.PI * 2;

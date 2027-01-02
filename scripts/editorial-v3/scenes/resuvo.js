@@ -10,6 +10,7 @@ import {
   smoothstep,
   lerp,
 } from '../shared.js';
+import { createBaoLiXi, createMaiBranch, createFloatingPetals } from '../tet_props.js';
 
 function drawResumeSheet(ctx, w, h, scanY, highlightProg, evalProg) {
   ctx.fillStyle = '#FCF8F4';
@@ -309,6 +310,32 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
   deepCard.position.set(1.52, 0.28, 0.35);
   group.add(deepCard);
 
+  // Tet seasonal accents: tasteful red envelope near folder + delicate mai branch at upper-right edge
+  const liXi = createBaoLiXi(THREE, { scale: 0.74, variant: 0 });
+  liXi.position.set(-1.72, 0.0, 1.28);
+  liXi.rotation.y = 0.28;
+  group.add(liXi);
+
+  const maiBranch = createMaiBranch(THREE, {
+    scale: 0.9,
+    density: 'normal',
+    swayAmp: 0.026,
+    phase: 2.1,
+    darkMode: false,
+  });
+  maiBranch.group.position.set(5.65, 0.52, -1.38);
+  maiBranch.group.rotation.set(0.62, -0.18, 0.08);
+  scene.add(maiBranch.group);
+
+  const petals = createFloatingPetals(THREE, {
+    count: 3,
+    bounds: { xMin: 0.8, xMax: 4.0, yMin: -0.1, yMax: 1.8, zMin: -1.3, zMax: 0.9 },
+    scale: 0.8,
+    seed: 303,
+    darkMode: false,
+  });
+  scene.add(petals.group);
+
   return {
     scene,
     camera,
@@ -347,6 +374,9 @@ export function createScene({ THREE, renderer, overlay, vignette, frameBorder })
       deepCard.position.x = lerp(2.35, 1.56, cardIn2);
       deepCard.position.y = lerp(0.04, 0.28, cardIn2);
       deepCard.rotation.x = 0.22;
+
+      maiBranch.update(t);
+      petals.update(t);
 
       const ang = t * Math.PI * 2;
       camera.position.x = 1.15 + Math.sin(ang) * 0.12;
